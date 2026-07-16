@@ -10,4 +10,4 @@ if [[ ! -x "${PYTHON}" ]]; then
     exit 1
 fi
 
-exec "${PYTHON}" "${PROJECT_DIR}/bot_prod_final.py"
+exec "${PYTHON}" "${PROJECT_DIR}/hellowork_bot.py"

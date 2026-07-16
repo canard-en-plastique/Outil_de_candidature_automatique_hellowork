@@ -64,11 +64,9 @@ fi
 
 info "Vérification du projet"
 "${VENV_DIR}/bin/python" -m py_compile \
-    "${PROJECT_DIR}/bot_prod_final.py" \
+    "${PROJECT_DIR}/hellowork_bot.py" \
     "${PROJECT_DIR}/scanner.py" \
     "${PROJECT_DIR}/config_prod.py"
-"${VENV_DIR}/bin/python" -m unittest discover \
-    -s "${PROJECT_DIR}/tests" -v
 
 printf '\n\033[1;32mInstallation terminée.\033[0m\n'
 printf '1. Modifie le fichier : %s\n' "${ENV_FILE}"

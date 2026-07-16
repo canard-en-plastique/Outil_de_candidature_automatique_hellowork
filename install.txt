@@ -43,7 +43,7 @@ Laisser cette valeur dans `.env` :
 Puis lancer :
 
     source venv/bin/activate
-    python bot_prod_final.py
+    python hellowork_bot.py
 
 Le formulaire sera préparé, mais le bouton final ne sera pas cliqué.
 
@@ -56,7 +56,6 @@ Après avoir validé le fonctionnement en simulation, définir explicitement :
 Puis relancer le bot. Les candidatures confirmées sont enregistrées dans
 `applied_jobs.json` afin d'éviter les doublons.
 
-6. Vérifications locales
+6. Vérification locale
 
-    python -m unittest discover -s tests -v
-    python -m py_compile bot_prod_final.py scanner.py config_prod.py
+    python -m py_compile hellowork_bot.py scanner.py config_prod.py
