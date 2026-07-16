@@ -1,0 +1,19 @@
+.env
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Données personnelles et captures de diagnostic
+*.pdf
+snapshot_*.html
+debug_*.html
+aufrepage.html
+bouton*.html
+conectbuton.html
+conexionpage.html
+
+# État local du bot
+applied_jobs.json
+hellowork_bot.log

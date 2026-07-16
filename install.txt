@@ -1,0 +1,62 @@
+Installation du bot HelloWork
+==============================
+
+Installation automatique recommandée
+-------------------------------------
+
+    ./setup.sh
+
+Configurer ensuite `.env`, puis lancer :
+
+    ./run.sh
+
+Installation manuelle
+---------------------
+
+1. Créer et activer l'environnement
+
+    cd hellowork_bot
+    python3 -m venv venv
+    source venv/bin/activate
+    pip install -r requirements.txt
+
+2. Vérifier Chrome
+
+    google-chrome --version
+
+3. Configurer le bot
+
+Le fichier `.env` contient la configuration locale et les identifiants. Il ne
+doit jamais être partagé ou ajouté à Git. Pour une nouvelle installation :
+
+    cp .env.example .env
+    chmod 600 .env
+
+Le CV local est facultatif : HelloWork utilise normalement celui du profil.
+
+4. Tester sans envoyer
+
+Laisser cette valeur dans `.env` :
+
+    DRY_RUN="true"
+
+Puis lancer :
+
+    source venv/bin/activate
+    python bot_prod_final.py
+
+Le formulaire sera préparé, mais le bouton final ne sera pas cliqué.
+
+5. Autoriser les envois réels
+
+Après avoir validé le fonctionnement en simulation, définir explicitement :
+
+    DRY_RUN="false"
+
+Puis relancer le bot. Les candidatures confirmées sont enregistrées dans
+`applied_jobs.json` afin d'éviter les doublons.
+
+6. Vérifications locales
+
+    python -m unittest discover -s tests -v
+    python -m py_compile bot_prod_final.py scanner.py config_prod.py
