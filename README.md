@@ -152,20 +152,6 @@ Les captures sont locales et exclues du dépôt Git.
 └── requirements.txt   # Dépendances Python
 ```
 
-## Sécurité
-
-Les éléments suivants sont exclus du dépôt :
-
-- identifiants du fichier `.env` ;
-- CV et autres fichiers PDF ;
-- captures HTML ;
-- journaux d'exécution ;
-- historique des candidatures ;
-- environnement virtuel Python.
-
-Ne publiez jamais votre fichier `.env` ou une capture contenant vos
-informations personnelles.
-
 ## Dépannage
 
 ### Le navigateur ne démarre pas
