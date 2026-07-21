@@ -8,6 +8,7 @@ Python et Selenium.
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Selenium](https://img.shields.io/badge/Selenium-4.41-43B02A?logo=selenium&logoColor=white)](https://www.selenium.dev/)
 [![License](https://img.shields.io/badge/usage-personnel-blue)](#avertissement)
+[![Partenaire](https://img.shields.io/badge/partenaire-FlowStudent-7C3AED)](https://flowstudent.fr)
 
 </div>
 
@@ -171,6 +172,18 @@ terminal. Le navigateur reste ouvert tant que la session n'est pas confirmée.
 
 Utilisez `scanner.py` pour produire une capture locale et adapter les sélecteurs
 Selenium.
+
+## Partenaire
+
+<div align="center">
+
+### En partenariat avec [FlowStudent](https://flowstudent.fr)
+
+Ce projet est présenté en partenariat avec FlowStudent.
+
+[Découvrir FlowStudent](https://flowstudent.fr)
+
+</div>
 
 ## Avertissement
 
