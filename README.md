@@ -1,9 +1,9 @@
 <div align="center">
 
-# Outil de candidature automatique HelloWork
+# Bot HelloWork — Outil de candidature automatique
 
-Automatisez la recherche et la préparation de candidatures sur HelloWork avec
-Python et Selenium.
+Un bot HelloWork open source pour automatiser la recherche et la préparation
+de candidatures avec Python et Selenium.
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Selenium](https://img.shields.io/badge/Selenium-4.41-43B02A?logo=selenium&logoColor=white)](https://www.selenium.dev/)
@@ -14,9 +14,9 @@ Python et Selenium.
 
 ## Présentation
 
-Ce projet automatise les étapes répétitives d'une recherche d'emploi sur
-HelloWork : connexion, recherche des offres, filtrage, ouverture des annonces
-et préparation du formulaire de candidature.
+Ce projet de bot HelloWork automatise les étapes répétitives d'une recherche
+d'emploi : connexion, recherche des offres, filtrage, ouverture des annonces et
+préparation du formulaire de candidature.
 
 La sécurité reste prioritaire : le projet démarre en **mode simulation** et ne
 clique pas sur le bouton final d'envoi tant que cette action n'a pas été
@@ -177,9 +177,9 @@ Selenium.
 
 <div align="center">
 
-### En partenariat avec [FlowStudent](https://flowstudent.fr)
-
-Ce projet est présenté en partenariat avec FlowStudent.
+<a href="https://flowstudent.fr">
+  <img src="assets/flowstudent-partenaire.png" alt="Partenaire FlowStudent" width="100%">
+</a>
 
 [Découvrir FlowStudent](https://flowstudent.fr)
 
